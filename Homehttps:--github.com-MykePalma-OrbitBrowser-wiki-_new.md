@@ -19,9 +19,3 @@ Orbit is a lightweight Windows browser built on Microsoft Edge WebView2, the Chr
 | [Troubleshooting](Troubleshooting) | Common problems and fixes |
 | [Design](Design) | The design principles behind the interface, with sources |
 | [Building from Source](Building-from-Source) | Compile it yourself, run the self-test |
-
-## At a glance
-
-- Microsoft Edge WebView2 engine with GPU rendering, so sites behave as they do in Chrome.
-- Chrome extensions, including uBlock Origin ([Extensions](Extensions)). No account sync and no password manager (yet).
-- Plays H.264, AAC, VP9 and AV1 video.
