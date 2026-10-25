@@ -2,7 +2,7 @@
 
 Orbit needs **Windows 10 or 11, 64-bit**. There is no installer.
 
-1. Download **[Orbit-win-x64.zip](https://github.com/MykePalma/OrbitBrowser/releases/latest/download/Orbit-win-x64.zip)** (about 250 MB, because it includes the Chromium engine and the .NET runtime).
+1. Download **[Orbit-win-x64.zip](https://github.com/MykePalma/OrbitBrowser/releases/latest/download/Orbit-win-x64.zip)** (about 75 MB; it includes the .NET runtime, and the browser engine comes from the Microsoft Edge WebView2 Runtime that Windows already has).
 2. Right-click the zip and choose **Extract All…**, or unzip it with any tool. Put the `Orbit` folder wherever you like, for example `C:\Apps\Orbit`.
 3. Open the folder and run **`Orbit.exe`**.
 

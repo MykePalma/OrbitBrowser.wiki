@@ -7,10 +7,13 @@ A copy of Orbit may still be running in the background and holding the browser c
 Orbit isn't code-signed. Choose **More info → Run anyway**. See [Installing](Installing).
 
 ## Video does not play
-Orbit uses the stock Chromium Embedded Framework, which leaves out the proprietary H.264 and AAC codecs for licensing reasons. Sites that also offer VP9, AV1 or Opus (such as YouTube) work fine; sites that offer only H.264/AAC won't play video. This can't be fixed without a custom Chromium build.
+Orbit plays H.264, AAC, VP9 and AV1 through the Microsoft Edge WebView2 Runtime. If a video still won't play, update Windows (the runtime updates with it), check that the site works in Microsoft Edge.
+
+## "Orbit needs the Microsoft Edge WebView2 Runtime"
+Orbit draws web pages with the WebView2 Runtime, which comes with Windows 11 and current Windows 10. If your computer doesn't have it, Orbit offers to open Microsoft's download page. Install the "Evergreen Standalone Installer", then start Orbit again.
 
 ## A site looks broken
-Turn off **Block ads and trackers** in Settings and reload. Some sites depend on scripts from blocked domains.
+If an extension (such as an ad blocker) breaks a page, turn it off for a moment by removing it in Settings → Extensions, or right-click its icon next to the address bar. See [Extensions](Extensions).
 
 ## A site asks for the camera, microphone or location
 Orbit shows a Yes/No prompt each time. Nothing is allowed without your answer.

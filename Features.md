@@ -1,7 +1,7 @@
 # Features
 
 ## Browsing
-- Chromium engine with GPU-accelerated rendering.
+- Microsoft Edge WebView2 engine with GPU-accelerated rendering.
 - **Address bar**: type a web address or search words. Suggestions come from your bookmarks and history. `Alt+Enter` opens the result in a new tab; `Ctrl+Enter` turns `example` into `www.example.com`. A padlock marks https pages and a warning marks plain http.
 - **Search engines**: DuckDuckGo (default), Google, Bing, Brave, Startpage, Ecosia, or any URL containing `%s`.
 - **Find in page** with a match count and optional match case.
@@ -22,7 +22,7 @@
 
 ## Privacy
 - **Private windows** keep no history, cookies or cache after you close them.
-- Built-in **ad and tracker blocking** for a list of common ad and analytics domains (Settings → Block ads and trackers).
+- **Extensions**: install Chrome extensions from the Chrome Web Store ("Add to Orbit"), a folder or a zip. They appear as icons next to the address bar. See [Extensions](Extensions).
 - Clear history, cookies and cache from Settings.
 
 ## Updates
@@ -33,4 +33,4 @@
 - Choose the download folder, or have Orbit ask where to save each file.
 
 ## Not included
-Extensions, sync, a password manager, and H.264/AAC video. See [Troubleshooting](Troubleshooting).
+Account sync, a password manager, extension toolbar buttons and pop-ups, and the Chrome Web Store. See [Extensions](Extensions).

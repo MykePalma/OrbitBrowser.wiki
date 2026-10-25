@@ -21,7 +21,8 @@ Zip the `publish/Orbit` folder. `--self-contained true` bundles the .NET runtime
 | File | Contents |
 |---|---|
 | `MainWindow.xaml` / `.xaml.cs` | The window: tab strip, toolbar, bookmarks bar, find bar, split view, shortcuts |
-| `Handlers.cs` | Chromium callbacks: downloads, context menu, popups, permissions, dialogs, ad blocking |
+| `MainWindow.Web.cs`, `Wv.cs` | Connects each tab's WebView2 to the window: navigation, downloads, context menu, permissions, dialogs |
+| `Extensions.cs`, `MainWindow.Ext.cs` | Chrome extensions: install, toolbar icons, pop-ups, Web Store bar |
 | `Models.cs` | Data store (bookmarks, history, settings), the `Tab` model, URL handling, the new-tab page |
 | `BookmarkUi.cs`, `Dialogs.cs` | Bookmark manager and dialog, history, downloads and settings windows |
 | `Icons.cs` | Material Design icons for menus |
@@ -29,7 +30,7 @@ Zip the `publish/Orbit` folder. `--self-contained true` bundles the .NET runtime
 | `Assets/` | The Orbit logo (SVG, PNG and multi-size ICO) |
 | `docs/` | The project website (GitHub Pages) |
 
-Built with [CefSharp](https://github.com/cefsharp/CefSharp) (Chromium Embedded Framework for .NET) and [MaterialDesignInXamlToolkit](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit).
+Built with [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) and [MaterialDesignInXamlToolkit](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit).
 
 ## Publishing a release
 Orbit's updater reads the repository's latest GitHub release. To ship an update: raise `<Version>` in `Lite.csproj`, publish and zip as above, name the zip exactly `Orbit-win-x64.zip`, then create a release whose tag is `v` plus the version (for example `v1.0.2`) with that zip attached. GitHub adds the SHA-256 digest automatically, which the updater requires.

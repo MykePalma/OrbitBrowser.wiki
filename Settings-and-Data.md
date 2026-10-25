@@ -8,8 +8,7 @@ Open **Settings** from the ⋮ menu (or `Ctrl+,`).
 | Home page | Where the Home button and new windows go. Default is the Orbit new-tab page. |
 | Restore tabs from last session | Reopens your tabs when Orbit starts. |
 | Show bookmarks bar | Hide or show the bar under the toolbar. |
-| Block ads and trackers | Blocks requests to a built-in list of common ad and analytics domains. If a site misbehaves, try turning this off. |
-| Force dark mode on web pages | Asks Chromium to darken pages. Needs a restart. |
+| Force dark mode on web pages | Asks the browser engine to darken pages. Needs a restart. |
 | Keep Orbit up to date automatically | Checks GitHub at start-up and installs verified updates. See [Updating](Updating). The **Check for updates** button works on demand. |
 | Download folder | Where files are saved; optionally ask each time. |
 | Clear history / cookies / cache | One-click buttons. |
@@ -23,7 +22,9 @@ Open **Settings** from the ⋮ menu (or `Ctrl+,`).
 | Item | What it is |
 |---|---|
 | `data.json` | Bookmarks, folders, history (up to 5,000 entries), settings, last session |
-| `cache\` | Chromium's cookies, cache and site data |
+| `filters\` | The downloaded ad-blocking filter lists |
+| `webview2\` | The browser engine's cookies, cache and site data |
+| `extensions\` | Chrome extensions you installed |
 | `newtab.html` | The generated new-tab page |
 
 To reset Orbit completely, close it and delete that folder. To keep your data somewhere else (for example on a USB stick), set the `ORBIT_DATA_DIR` environment variable to that folder before starting Orbit.

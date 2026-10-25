@@ -5,6 +5,7 @@
 - [Tabs and Split View](Tabs-and-Split-View)
 - [Bookmarks](Bookmarks)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [Extensions](Extensions)
 - [Updating](Updating)
 - [Settings and Data](Settings-and-Data)
 - [Troubleshooting](Troubleshooting)
